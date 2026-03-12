@@ -1,0 +1,19 @@
+name: AuraPlugin
+version: 1.0.0
+main: de.javakuba.aura.AuraPlugin
+api-version: 1.20
+author: javakuba
+description: Aura pushback plugin
+
+commands:
+  aura:
+    description: Aura command
+    usage: /aura [on|off|add|remove|reload] [player]
+
+permissions:
+  aura.use:
+    description: Allows using /aura on/off
+    default: false
+  aura.admin:
+    description: Allows /aura add/remove/reload
+    default: op

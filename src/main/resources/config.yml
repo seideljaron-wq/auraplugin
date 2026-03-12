@@ -1,0 +1,10 @@
+# Players allowed to use /aura (besides javakuba who always has access)
+# Add player names or UUIDs here
+allowed-players:
+  - javakuba
+
+# Radius in blocks - players closer than this get pushed back
+push-radius: 2.0
+
+# Strength of the pushback velocity
+push-strength: 0.8
